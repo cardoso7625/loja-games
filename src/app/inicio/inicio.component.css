@@ -1,0 +1,12 @@
+main { min-height: 500px; }
+
+#section-banner { min-height: 400px; }
+#section-banner img { height: 500px; object-fit: cover; }
+
+#section-cards { padding: 20px; }
+#section-cards h2 { margin: 20px 0; }
+
+.card-produto { width: 95%; margin: 0 auto; }
+.card-produto img { height: 280px; object-fit: contain; }
+
+.preco { font-weight: bold; font-size: 18px; }
